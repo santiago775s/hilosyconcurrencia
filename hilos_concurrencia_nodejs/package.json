@@ -1,0 +1,13 @@
+{
+  "name": "hilos-concurrencia-nodejs",
+  "version": "1.0.0",
+  "description": "Ejercicios de hilos y concurrencia en Node.js con Worker Threads",
+  "main": "src/index.js",
+  "scripts": {
+    "basico": "node src/basico/main.js",
+    "intermedio": "node src/intermedio/main.js",
+    "avanzado": "node src/avanzado/main.js"
+  },
+  "author": "Santiago Torres",
+  "license": "ISC"
+}
